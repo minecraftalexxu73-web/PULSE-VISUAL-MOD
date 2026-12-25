@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "pulsevisual",
+    "name": "PULSE VISUAL MOD",
+    "description": "Purple and Black visual mod for Minecraft 1.8.9",
+    "version": "1.0",
+    "mcversion": "1.8.9",
+    "authorList": ["PULSE"],
+    "credits": "PULSE Team"
+  }
+]
